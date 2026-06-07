@@ -1,0 +1,11 @@
+dn: ou=Administracion,dc=empresa,dc=local
+objectClass: organizationalUnit
+ou: Administracion
+
+dn: ou=Soporte,dc=empresa,dc=local
+objectClass: organizationalUnit
+ou: Soporte
+
+dn: ou=Desarrollo,dc=empresa,dc=local
+objectClass: organizationalUnit
+ou: Desarrollo	

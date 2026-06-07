@@ -1,0 +1,10 @@
+dn: ou=Administracion,dc=empresa,dc=local
+objectClass: organizationalUnit
+ou: Administracion
+
+dn: uid=admin1,ou=Administracion,dc=empresa,dc=local
+objectClass: inetOrgPerson
+uid: admin1
+cn: Admin Uno
+sn: Admin
+userPassword: 123456

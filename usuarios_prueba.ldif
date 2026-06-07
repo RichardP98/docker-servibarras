@@ -1,0 +1,6 @@
+dn: uid=prueba1,ou=Soporte,dc=empresa,dc=local
+objectClass: inetOrgPerson
+uid: prueba1
+cn: Usuario Prueba
+sn: Prueba
+userPassword: prueba123
